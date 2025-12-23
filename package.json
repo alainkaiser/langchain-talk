@@ -14,7 +14,7 @@
     "cohere-ai": "^5.0.2",
     "dotenv": "^16.3.1",
     "faiss-node": "^0.3.0",
-    "langchain": "^0.0.144",
+    "langchain": "^0.3.37",
     "openai": "^4.4.0",
     "prompts": "^2.4.2"
   }
